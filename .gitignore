@@ -1,0 +1,11 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+.env
+.env.*
+secrets.json
+*.zip
+.DS_Store
+Thumbs.db

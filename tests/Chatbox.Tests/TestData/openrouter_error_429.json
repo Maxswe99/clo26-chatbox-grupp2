@@ -1,0 +1,7 @@
+{
+  "error": {
+    "code": 429,
+    "message": "Rate limit exceeded: free-models-per-min",
+    "metadata": { "headers": { "X-RateLimit-Limit": "20" } }
+  }
+}

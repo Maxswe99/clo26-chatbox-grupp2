@@ -1,0 +1,4 @@
+{
+  "errorCode": "UNSUPPORTED_MODEL",
+  "message": "Model no-such-model-xyz is not supported"
+}

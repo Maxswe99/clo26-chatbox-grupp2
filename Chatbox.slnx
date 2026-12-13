@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="src/Chatbox/Chatbox.csproj" />
+  <Project Path="tests/Chatbox.Tests/Chatbox.Tests.csproj" />
+</Solution>

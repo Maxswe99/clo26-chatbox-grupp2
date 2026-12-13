@@ -1,0 +1,127 @@
+{
+  "aiRecord": {
+    "uuid": "00000000-0000-0000-0000-000000000002",
+    "model": "openai/gpt-oss-120b",
+    "type": "UNIFY_CHAT_WITH_AI",
+    "metadata": {
+      "credit": 0,
+      "executionTime": 0.791,
+      "creditReservation": {
+        "state": "released",
+        "reservedCredit": 14161
+      }
+    },
+    "rating": null,
+    "feedback": null,
+    "reportReason": null,
+    "conversationId": null,
+    "status": "FAILURE",
+    "createdAt": "2026-12-13T23:02:10.688Z",
+    "aiRecordDetail": {
+      "promptObject": {
+        "prompt": "Säg hej som tomten, en mening.",
+        "settings": {
+          "withMemories": false,
+          "historySettings": {
+            "isMixed": false,
+            "historyMessageLimit": 10
+          },
+          "webSearchSettings": {
+            "maxWord": 1000,
+            "numOfSite": 3,
+            "webSearch": false
+          }
+        },
+        "attachments": {
+          "files": [],
+          "images": []
+        },
+        "promptToken": 12,
+        "historyToken": 12,
+        "linkContentList": [],
+        "searchContentList": [],
+        "youtubeUrls": []
+      },
+      "resultObject": {
+        "code": "REPLICATE_SERVICE_UNEXPECTED_ERROR",
+        "name": "ExternalError",
+        "context": "{\"service\":\"replicate\"}",
+        "details": "{\"errorMessage\":\"Prediction does not support streaming\",\"error\":{\"name\":\"Error\"}}",
+        "message": "The replicate service is a bit busy right now or facing a temporary issue. Please try again shortly. We appreciate your patience!",
+        "traceId": "6a3271e6da288a0d125cbc1dc8ee6a2e",
+        "errorSeverity": "high"
+      },
+      "responseObject": {}
+    },
+    "additionalData": null,
+    "modelDetail": {
+      "uuid": "0a2d2b92-cbb1-4e79-874d-929d9d39c65c",
+      "modelId": "openai/gpt-oss-120b",
+      "name": "GPT OSS 120b - OpenAI",
+      "group": "openai/gpt_oss",
+      "provider": "replicate",
+      "status": "ACTIVE",
+      "cutoffDate": "Jun 2024",
+      "logoUrl": "/resources/model-logos/gpt-oss-120b.png",
+      "features": [
+        "CHAT_WITH_AI",
+        "GRAMMAR_CHECKER",
+        "CONTENT_EXPANDER",
+        "CONTENT_SHORTENER",
+        "CONTENT_TRANSLATOR",
+        "REWRITER",
+        "PARAPHRASER",
+        "SUMMARIZER",
+        "YOUTUBE_SUMMARIZER",
+        "YOUTUBE_TRANSCRIBER",
+        "YOUTUBE_TRANSLATOR",
+        "CONTENT_GENERATOR_BLOG_ARTICLE",
+        "CONTENT_GENERATOR_INSTAGRAM_POST",
+        "CONTENT_GENERATOR_FACEBOOK_POST",
+        "CONTENT_GENERATOR_FACEBOOK_ADS",
+        "CONTENT_GENERATOR_GOOGLE_ADS",
+        "CONTENT_GENERATOR_TIKTOK_DESCRIPTION",
+        "CONTENT_GENERATOR_X_TWEET",
+        "CONTENT_GENERATOR_LINKEDIN_POST",
+        "CONTENT_GENERATOR_EMAIL",
+        "CONTENT_GENERATOR_EMAIL_REPLY",
+        "CONTENT_GENERATOR_LINKEDIN_COMMENT",
+        "CONTENT_GENERATOR_X_COMMENT",
+        "CONTENT_GENERATOR_FACEBOOK_COMMENT",
+        "CONTENT_GENERATOR_BRAND_VOICE",
+        "KEYWORD_RESEARCH",
+        "CHAT_WITH_YOUTUBE_VIDEO",
+        "PRESENTATION_GENERATOR",
+        "DOCUMENT_TRANSLATOR",
+        "UNIFY_CHAT_WITH_AI"
+      ],
+      "creditMetadata": {
+        "INPUT": 0.18,
+        "OUTPUT": 0.72,
+        "CONTEXT": 131072,
+        "MAX_OUTPUT_TOKEN": 65536
+      },
+      "modality": {
+        "INPUT": [
+          "text"
+        ],
+        "OUTPUT": [
+          "text"
+        ]
+      },
+      "information": "**Large open-source GPT model offering enhanced capabilities for advanced community applications**\n\n### 💡 Use Cases\n- 🔬 **Advanced research** - Complex academic and scientific studies\n- 🧠 **Complex reasoning** - Multi-step problem solving and analysis\n- 💻 **Software development** - Advanced programming and system design\n- 📊 **Data science** - Sophisticated analytics and machine learning\n- 🎯 **Enterprise prototyping** - Testing advanced AI capabilities\n- 🌐 **Community projects** - Large-scale open-source AI initiatives\n\n### 📄 Context window\n- Up to 131,072 tokens (~98,000 words) - Extended context for advanced applications",
+      "createdAt": "2025-09-09T04:51:15.055Z",
+      "createdBy": "SYSTEM",
+      "updatedAt": "2025-09-15T04:21:16.327Z",
+      "updatedBy": "SYSTEM",
+      "deprecationDate": null,
+      "releasedAt": null,
+      "numberOfStars": 1,
+      "creditEstimation": {
+        "onePageInputCredits": 360,
+        "onePageOutputCredits": 1441,
+        "contextInWords": 174763
+      }
+    }
+  }
+}

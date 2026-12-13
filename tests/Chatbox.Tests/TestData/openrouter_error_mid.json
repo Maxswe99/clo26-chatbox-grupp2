@@ -1,0 +1,16 @@
+{
+  "id": "gen-1700000001-ZyXwVuTsRqPoNmLk",
+  "provider": "ExampleProvider",
+  "model": "example/free-model:free",
+  "object": "chat.completion",
+  "created": 1700000001,
+  "choices": [
+    {
+      "finish_reason": "error",
+      "native_finish_reason": "error",
+      "index": 0,
+      "message": { "role": "assistant", "content": "Ho ho ho! Renarna mår utm" },
+      "error": { "code": 502, "message": "Upstream connection dropped" }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+using Chatbox.Clients;
+using Chatbox.Models;
+
+namespace Chatbox.Chat;
+
+/// <summary>
+/// Kärnan i chatboxen. Den känner bara till <see cref="IChatClient"/>, aldrig OpenRouter eller 1minAI.
+/// Då kan den testas med en mock, helt utan nätverk.
+///
+/// DEN HÄR VERSIONEN FUNGERAR, MEN HAR INGET MINNE: varje fråga skickas ensam, så tomten glömmer allt ni sagt tidigare.
+/// Prova själva: säg "Jag heter Kim", och fråga sedan "Vad heter jag?". Det är er uppgift att ändra på det.
+///
+/// Slice 3: historiken. Hela chatten är en lista av meddelanden som skickas med vid varje anrop.
+/// Slice 4: fakta som är inbakade från start, så att tomten "vet" dem utan att någon frågat.
+/// Slice 5: tomteprompten, en systemprompt som får tomten att prata elfiskt.
+/// Slice 6: starta ett nytt samtal (och som VG: spara och ladda).
+///
+/// Skriv testerna FÖRST (tests/Chatbox.Tests). Lägg till det ni behöver, till exempel en egenskap för historiken.
+/// </summary>
+public sealed class ChatSession
+{
+    private readonly IChatClient _client;
+
+    public ChatSession(IChatClient client) => _client = client;
+
+    public Task<ChatReply> AskAsync(string userText, CancellationToken cancellationToken = default)
+    {
+        // Bara den här frågan skickas, ingen historik. Det är därför det inte finns något minne.
+        var message = new List<ChatMessage> { ChatMessage.User(userText) };
+        return _client.SendAsync(message, cancellationToken);
+    }
+}
