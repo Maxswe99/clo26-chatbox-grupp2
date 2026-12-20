@@ -56,9 +56,10 @@ En rad per möte, kort. Hindren är det viktigaste. Fyll i varje gång, inte i e
 ## Sprintplanering
 
 **Sprint 1** (mån 14 dec)
-- Mål:
-- Stories vi tar (se `BACKLOG.md`):
-- Estimat totalt:
+- Mål: Förbättra felhanteringen och göra det möjligt för tomten att komma ihåg tidigare meddelanden så att samtalet hänger ihop.
+- Stories vi tar (se `BACKLOG.md`): US-1 och US-2.
+- Estimat totalt: 7 timmar (4 + 3).
+
 
 **Sprint 2** (mån 21 dec)
 - Mål:
