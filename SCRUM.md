@@ -51,14 +51,15 @@ En rad per möte, kort. Hindren är det viktigaste. Fyll i varje gång, inte i e
 
 | Datum | Vilka var med | Hinder | Beslut |
 |-------|---------------|--------|--------|
-|       |               |        |        |
+| 18 dec| Max, Daniella, Lazo, Aysha| Max hade problem med parsern för API-svar. Daniella kunde inte merga sin Pull Request på grund av behörigheter. Lazo hade problem med att spara samtalshistoriken i `ChatSession`.|  Max hade problem med parsern för API-svar. Daniella kunde inte merga sin Pull Request på grund av behörigheter. Lazo hade problem med att spara samtalshistoriken i `ChatSession`. | Max löste parserproblemen. Daniella fick rätt behörigheter och kunde merga sin PR. Lazo implementerade samtalshistoriken och fick alla 18 tester att passera. Aysha skapade Jira-projektet och lade till kort för alla fem user stories från `BACKLOG.md`.|
 
 ## Sprintplanering
 
 **Sprint 1** (mån 14 dec)
-- Mål:
-- Stories vi tar (se `BACKLOG.md`):
-- Estimat totalt:
+- Mål: Förbättra felhanteringen och göra det möjligt för tomten att komma ihåg tidigare meddelanden så att samtalet hänger ihop.
+- Stories vi tar (se `BACKLOG.md`): US-1 och US-2.
+- Estimat totalt: 7 timmar (4 + 3).
+
 
 **Sprint 2** (mån 21 dec)
 - Mål:
