@@ -30,10 +30,10 @@ Varje person har **en roll per sprint**, och ingen har samma roll i båda sprint
 
 | Namn     | Roll sprint 1 | Roll sprint 2 |
 |----------|-----------|---------------|
-| Max      | Git-ansvarig          | x             |
-| Lazo     | Testansvarig          | x             |
-| Daniella | Dokumentationsansvarig          | x             |
-| Aysha    | Scrum Master          | x             |
+| Max      | Git-ansvarig          | Dokumentationsansvarig             |
+| Lazo     | Testansvarig          | Testansvarig             |
+| Daniella | Dokumentationsansvarig          | Git-ansvarig             |
+| Aysha    | Scrum Master          | Scrum Master             |
 
 ## Daily scrum: planeringen
 
