@@ -34,7 +34,7 @@ Scenario: Andra frågan
 ### US-3: Tomten kan fakta från start
 Som användare vill jag att tomten känner till verkstaden, så att han kan svara utan att jag förklarar.
 
-Estimat: 2 timmar | Status: Att göra | Sprint: 2 | Ansvarig: 
+Estimat: 2 timmar | Status: Klar | Sprint: 2 | Ansvarig: Daniella 
 
 ```gherkin
 Scenario: Fakta finns först
@@ -71,7 +71,7 @@ Scenario: Nytt samtal
 |----|-------|---------|--------|--------|----------|
 | US-1 | Fel ger ett begripligt meddelande | 4 h | Klar | 1 | Max |
 | US-2 | Tomten minns samtalet | 3 h | Att göra | 1 |  |
-| US-3 | Tomten kan fakta från start | 2 h | Att göra | 2 |  |
+| US-3 | Tomten kan fakta från start | 2 h | Klar | 2 | Daniella |
 | US-4 | Tomten pratar som en tomte | 2 h | Att göra | 2 |  |
 | US-5 | Starta ett nytt samtal | 2 h | Att göra | 2 |  |
 
