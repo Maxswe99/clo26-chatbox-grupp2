@@ -9,7 +9,11 @@ namespace Chatbox.Chat;
 public sealed class ChatSession
 {
     private readonly IChatClient _client;
-    private readonly List<ChatMessage> _history = new();
+    public static readonly ChatMessage WorkshopFacts = ChatMessage.System(
+        "Fakta om verkstaden: den ligger på Nordpolen, åtta renar drar tomtens släde " +
+        "och hundratals tomtenissar hjälper tomten med klappar till barn jorden runt.");
+
+    private readonly List<ChatMessage> _history = new() { WorkshopFacts };
 
     public ChatSession(IChatClient client) => _client = client;
 

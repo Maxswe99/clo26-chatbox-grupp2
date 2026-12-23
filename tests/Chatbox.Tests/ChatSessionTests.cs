@@ -43,14 +43,32 @@ public class ChatSessionTests
 
         await client.Received(1).SendAsync(
             Arg.Is<IReadOnlyList<ChatMessage>>(h =>
-                h.Count == 3 &&
-                h[0] == ChatMessage.User("Hej tomten") &&
-                h[1] == ChatMessage.Assistant("Ho ho ho!") &&
-                h[2] == ChatMessage.User("Vad heter du?")),
+                h.Count == 4 &&
+                h[0] == ChatSession.WorkshopFacts &&
+                h[1] == ChatMessage.User("Hej tomten") &&
+                h[2] == ChatMessage.Assistant("Ho ho ho!") &&
+                h[3] == ChatMessage.User("Vad heter du?")),
             Arg.Any<CancellationToken>());
     }
 
-    // TODO slice 4: de inbakade fakta finns först i historiken, redan vid första frågan.
+    [Fact]
+    public async Task AskAsync_FirstQuestion_SendsWorkshopFactsFirst()
+    {
+        IChatClient client = Substitute.For<IChatClient>();
+        client.SendAsync(Arg.Any<IReadOnlyList<ChatMessage>>(),
+            Arg.Any<CancellationToken>()).Returns(new ChatReply("Ho ho ho!"));
+
+        var session = new ChatSession(client);
+
+        await session.AskAsync("Hej tomten!");
+
+        await client.Received(1).SendAsync(
+            Arg.Is<IReadOnlyList<ChatMessage>>(h => 
+                h.Count == 2 &&
+                h[0] == ChatSession.WorkshopFacts && 
+                h[1] == ChatMessage.User("Hej tomten!")), 
+            Arg.Any<CancellationToken>());
+    }
     // TODO slice 5: tomteprompten finns först i historiken.
     // TODO: när klienten kastar ChatException ska historiken inte få en halv fråga utan svar. Besluta och testa.
 }
