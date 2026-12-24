@@ -52,6 +52,7 @@ En rad per möte, kort. Hindren är det viktigaste. Fyll i varje gång, inte i e
 | Datum | Vilka var med | Hinder | Beslut |
 |-------|---------------|--------|--------|
 | 18 dec| Max, Daniella, Lazo, Aysha| Max hade problem med parsern för API-svar. Daniella kunde inte merga sin Pull Request på grund av behörigheter. Lazo hade problem med att spara samtalshistoriken i `ChatSession`.|  Max hade problem med parsern för API-svar. Daniella kunde inte merga sin Pull Request på grund av behörigheter. Lazo hade problem med att spara samtalshistoriken i `ChatSession`. | Max löste parserproblemen. Daniella fick rätt behörigheter och kunde merga sin PR. Lazo implementerade samtalshistoriken och fick alla 18 tester att passera. Aysha skapade Jira-projektet och lade till kort för alla fem user stories från `BACKLOG.md`.|
+| 22 dec | Max, Lazo, Daniella, Aysha | Inga särskilda hinder rapporterades. | Gruppen gick igenom och uppdaterade rollfördelningen inför sprint 2 i `SCRUM.md`. |
 
 ## Sprintplanering
 
