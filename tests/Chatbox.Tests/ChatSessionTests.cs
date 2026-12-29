@@ -85,14 +85,12 @@ public class ChatSessionTests
 
         await client.Received(1).SendAsync(
             Arg.Is<IReadOnlyList<ChatMessage>>(h =>
-                h.Count == 2 &&
-                h[0] == ChatSession.WorkshopFacts &&
-                h[1] == ChatMessage.User("Vad vet du om verkstaden?")),
+                h.Count == 3 &&
+                h[0] == ChatSession.SantaPrompt &&
+                h[1] == ChatSession.WorkshopFacts &&
+                h[2] == ChatMessage.User("Vad vet du om verkstaden?")),
             Arg.Any<CancellationToken>());
     }
-
-    // TODO slice 5: tomteprompten finns först i historiken.
-    // TODO: när klienten kastar ChatException ska historiken inte få en halv fråga utan svar. Besluta och testa.
 
     [Fact]
     public async Task AskAsync_FirstQuestion_SendsPromptFactsAndQuestionInOrder()
