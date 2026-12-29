@@ -54,6 +54,9 @@ En rad per möte, kort. Hindren är det viktigaste. Fyll i varje gång, inte i e
 | 18 dec| Max, Daniella, Lazo, Aysha| Max hade problem med parsern för API-svar. Daniella kunde inte merga sin Pull Request på grund av behörigheter. Lazo hade problem med att spara samtalshistoriken i `ChatSession`.|  Max hade problem med parsern för API-svar. Daniella kunde inte merga sin Pull Request på grund av behörigheter. Lazo hade problem med att spara samtalshistoriken i `ChatSession`. | Max löste parserproblemen. Daniella fick rätt behörigheter och kunde merga sin PR. Lazo implementerade samtalshistoriken och fick alla 18 tester att passera. Aysha skapade Jira-projektet och lade till kort för alla fem user stories från `BACKLOG.md`.|
 | 22 dec | Max, Lazo, Daniella, Aysha | Inga särskilda hinder rapporterades. | Gruppen gick igenom och uppdaterade rollfördelningen inför sprint 2 i `SCRUM.md`. |
 | 23 dec | Daniella | Inga hinder rapporterades. | Daniella arbetade med Slice 4. Inbakade fakta lades först i historiken. PR #7 mergades och US-3 markerades som Klar i `BACKLOG.md`. |
+| 28 dec | Max, Daniella, Lazo, Aysha | Inga särskilda hinder rapporterades. | Max gick igenom och kontrollerade sin kod för Slice 1. Daniella hade slutfört Slice 4. Aysha undersökte möjligheten att boka Sprint 1-review och retrospektiv med Marcus. Lazo deltog i diskussionen om mötet. |
+| 29 dec | Max, Lazo, Daniella, Aysha | Rapporten och slutdokumentationen återstår att färdigställa. | Max rapporterade att alla fem user stories är klara och mergade till `main`, och att hela testsviten går grönt. Arbetet uppskattas vara cirka 75 % klart. Gruppen ska färdigställa dokumentationen inför inlämningen den 3 januari. Max är dokumentationsansvarig i sprint 2. |
+
 
 ## Sprintplanering
 
