@@ -43,11 +43,12 @@ public class ChatSessionTests
 
         await client.Received(1).SendAsync(
             Arg.Is<IReadOnlyList<ChatMessage>>(h =>
-                h.Count == 4 &&
-                h[0] == ChatSession.WorkshopFacts &&
-                h[1] == ChatMessage.User("Hej tomten") &&
-                h[2] == ChatMessage.Assistant("Ho ho ho!") &&
-                h[3] == ChatMessage.User("Vad heter du?")),
+                h.Count == 5 &&
+                h[0] == ChatSession.SantaPrompt &&
+                h[1] == ChatSession.WorkshopFacts &&
+                h[2] == ChatMessage.User("Hej tomten") &&
+                h[3] == ChatMessage.Assistant("Ho ho ho!") &&
+                h[4] == ChatMessage.User("Vad heter du?")),
             Arg.Any<CancellationToken>());
     }
 
@@ -64,9 +65,10 @@ public class ChatSessionTests
 
         await client.Received(1).SendAsync(
             Arg.Is<IReadOnlyList<ChatMessage>>(h => 
-                h.Count == 2 &&
-                h[0] == ChatSession.WorkshopFacts && 
-                h[1] == ChatMessage.User("Hej tomten!")), 
+                h.Count == 3 &&
+                h[0] == ChatSession.SantaPrompt && 
+                h[1] == ChatSession.WorkshopFacts && 
+                h[2] == ChatMessage.User("Hej tomten!")), 
             Arg.Any<CancellationToken>());
     }
 
