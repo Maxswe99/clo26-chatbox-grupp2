@@ -5,7 +5,7 @@
 ### US-1: Fel ger ett begripligt meddelande
 Som användare vill jag få ett tydligt felmeddelande när något går fel, så att appen inte kraschar.
 
-Estimat: 4 timmar | Status: Klar | Sprint: 1 | Ansvarig: 
+Estimat: 4 timmar | Status: Klar | Sprint: 1 | Ansvarig: Max
 
 ```gherkin
 Scenario: Fel nyckel
@@ -22,7 +22,7 @@ Scenario: Svaret är inte JSON
 ### US-2: Tomten minns samtalet
 Som användare vill jag att tomten minns vad jag sagt, så att samtalet hänger ihop.
 
-Estimat: 3 timmar | Status: Att göra | Sprint: 1 | Ansvarig: 
+Estimat: 3 timmar | Status: Klar | Sprint: 1 | Ansvarig: Lazo
 
 ```gherkin
 Scenario: Andra frågan
@@ -46,7 +46,7 @@ Scenario: Fakta finns först
 ### US-4: Tomten pratar som en tomte
 Som användare vill jag att tomten svarar elfiskt och vänligt, så att det känns som jul.
 
-Estimat: 2 timmar | Status: Att göra | Sprint: 2 | Ansvarig: 
+Estimat: 2 timmar | Status: Klar | Sprint: 2 | Ansvarig: Max
 
 ```gherkin
 Scenario: Systemprompten
@@ -58,7 +58,7 @@ Scenario: Systemprompten
 ### US-5: Starta ett nytt samtal
 Som användare vill jag kunna börja om, så att tomten glömmer det gamla samtalet.
 
-Estimat: 2 timmar | Status: Att göra | Sprint: 2 | Ansvarig: Max
+Estimat: 2 timmar | Status: Klar | Sprint: 2 | Ansvarig: Max
 
 ```gherkin
 Scenario: Nytt samtal
@@ -69,20 +69,20 @@ Scenario: Nytt samtal
 
 | ID | Story | Estimat | Status | Sprint | Ansvarig |
 |----|-------|---------|--------|--------|----------|
-| US-1 | Fel ger ett begripligt meddelande | 4 h | Klar | 1 | Max |
-| US-2 | Tomten minns samtalet | 3 h | Att göra | 1 |  |
-| US-3 | Tomten kan fakta från start | 2 h | Klar | 2 | Daniella |
-| US-4 | Tomten pratar som en tomte | 2 h | Att göra | 2 |  |
-| US-5 | Starta ett nytt samtal | 2 h | Att göra | 2 |  |
+| US-1 | Fel ger ett begripligt meddelande | 4 h | Klar   | 1 | Max      |
+| US-2 | Tomten minns samtalet | 3 h | Klar   | 1 | Lazo     |
+| US-3 | Tomten kan fakta från start | 2 h | Klar   | 2 | Daniella |
+| US-4 | Tomten pratar som en tomte | 2 h | Klar   | 2 | Max      |
+| US-5 | Starta ett nytt samtal | 2 h | Klar   | 2 | Max      |
 
 (Status: Att göra, Pågår, Klar.)
 
 ## Sprintar
 
-| Sprint | Datum | Vad blev klart | Vad lärde vi oss | Estimerat mot faktiskt |
-|--------|-------|----------------|------------------|------------------------|
-| 1 | 14-18 dec | Slice 1: parsern hanterar felsvar, ogiltig JSON och tom text. Egen testfil tillagd. | Samma anrop kan ge fyra olika sorters svar, och statuskoden räcker inte. | Fråga Max (estimerat 4 h) |
-| 2 | 21 dec-3 jan | Fylls i efter sprint 2 | Fylls i efter sprint 2 | Fylls i efter sprint 2 |
+| Sprint | Datum | Vad blev klart | Vad lärde vi oss | Estimerat mot faktiskt        |
+|--------|-------|----------------|------------------|-------------------------------|
+| 1 | 14-18 dec | Slice 1: parsern hanterar felsvar, ogiltig JSON och tom text; egen testfil tillagd. Slice 3: `ChatSession` sparar och skickar med samtalshistoriken. | Samma anrop kan ge fyra olika sorters svar, och statuskoden räcker inte. | 7 h estimerat; faktisk tid okänd |
+| 2 | 21 dec-3 jan | Fylls i efter sprint 2 | Fylls i efter sprint 2 | Fylls i efter sprint 2        |
 
 ## Beslut och öppna frågor
 
