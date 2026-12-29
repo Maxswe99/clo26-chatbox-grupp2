@@ -23,6 +23,7 @@ public sealed class ChatSession
     public void StartNewConversation()
     {
         _history.Clear();
+        _history.Add(SantaPrompt);
         _history.Add(WorkshopFacts);
     }
 
