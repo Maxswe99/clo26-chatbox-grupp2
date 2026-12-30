@@ -15,7 +15,8 @@
 |------|----------------|--------------------------------------------|
 | Max  |                |                                            |
 | Lazo |                |                                            |
-|Daniella     |         |                                            |
+| Daniella |         |                                               |
+| Aysha |         |                                                  |
 
 ## Roller i Scrum
 
@@ -37,7 +38,7 @@ Skriv in varje persons git-namn exakt som det står i `git config user.name`. Sk
 |  Max |                        |                |                   |
 |  Lazo|                        |                |                   |
 |  Daniella    |                |                |                   |
-| Aysha | [Aysha] |                              | `SCRUM.md`, Scrum-planering och Daily Scrum |
+| Aysha | [Aysha] |                              |                   |
 
 ## Gruppregler
 
