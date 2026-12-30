@@ -4,24 +4,27 @@
 
 ## Grupp
 
-- **Gruppnamn:**
+- **Gruppnamn:** [clo26-chatbox-grupp2](https://github.com/Maxswe99/clo26-chatbox-grupp2/tree/main)
 - **Leverantör ni främst använder:** (Ollama, OpenRouter eller 1minAI)
-- **Kanban-verktyg och länk:**
+- **Kanban-verktyg och länk:** Jira, [Gruppens Jira-board](https://clo26-chatbox-grupp2.atlassian.net/jira/software/projects/SCRUM/boards/1?filter=assignee%20%3D%20empty&groupBy=none&sprint=)
 - **Inbjudan till `marcusjobb` bekräftad:** [ ] ja
 
 ## Medlemmar och Scrum-roller
 
 | Namn | Roll i gruppen | Ansvar i koden (klasser, tester, dokument) |
 |------|----------------|--------------------------------------------|
-|      |                |                                            |
-|      |                |                                            |
-|      |                |                                            |
+| Max  |                |                                            |
+| Lazo |                |                                            |
+|Daniella     |         |                                            |
 
 ## Roller i Scrum
 
 | Namn | Roll sprint 1 | Roll sprint 2 |
 |------|---------------|---------------|
-|      |               |               |
+| Max  | Git-ansvarig  | Dokumentationsansvarig |
+| Lazo | Testansvarig | Testansvarig |
+| Daniella | Dokumentationsansvarig | Git-ansvarig |
+| Aysha | Scrum Master | Scrum Master |
 
 Samma som i `SCRUM.md`. Ingen har samma roll i båda sprintarna.
 
@@ -31,9 +34,10 @@ Skriv in varje persons git-namn exakt som det står i `git config user.name`. Sk
 
 | Namn | Git-namn (`user.name`) | Ansvar i koden | Ansvar i dokument |
 |------|------------------------|----------------|-------------------|
-|      |                        |                |                   |
-|      |                        |                |                   |
-|      |                        |                |                   |
+|  Max |                        |                |                   |
+|  Lazo|                        |                |                   |
+|  Daniella    |                |                |                   |
+| Aysha | [Aysha] |                              | `SCRUM.md`, Scrum-planering och Daily Scrum |
 
 ## Gruppregler
 
