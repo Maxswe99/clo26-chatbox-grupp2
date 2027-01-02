@@ -113,4 +113,25 @@ public class ChatSessionTests
                 h[2] == ChatMessage.User("Hej tomten")),
             Arg.Any<CancellationToken>());
     }
+
+    [Fact]
+    public async Task AskAsync_WhenClientThrows_DoesNotKeepTheUnansweredQuestion()
+    {
+        IChatClient client = Substitute.For<IChatClient>();
+        client.SendAsync(Arg.Any<IReadOnlyList<ChatMessage>>(), Arg.Any<CancellationToken>())
+              .Returns<ChatReply>(_ => throw new ChatException("Fel nyckel"),
+                                  _ => new ChatReply("Ho ho ho!"));
+        var session = new ChatSession(client);
+
+        await Assert.ThrowsAsync<ChatException>(() => session.AskAsync("Hej tomten"));
+        await session.AskAsync("Hej igen");
+
+        await client.Received(1).SendAsync(
+            Arg.Is<IReadOnlyList<ChatMessage>>(h =>
+                h.Count == 3 &&
+                h[0] == ChatSession.SantaPrompt &&
+                h[1] == ChatSession.WorkshopFacts &&
+                h[2] == ChatMessage.User("Hej igen")),
+            Arg.Any<CancellationToken>());
+    }
 }
