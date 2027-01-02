@@ -1,7 +1,5 @@
 # Gruppen
 
-> Fyll i det här innan ni börjar koda. Läraren använder filen för att veta vem som gjort vad.
-
 ## Grupp
 
 - **Gruppnamn:** [clo26-chatbox-grupp2](https://github.com/Maxswe99/clo26-chatbox-grupp2/tree/main)
@@ -15,7 +13,7 @@
 |------|----------------|--------------------------------------------|
 | Max  |                |                                            |
 | Lazo |                |                                            |
-| Daniella |         |                                               |
+| Daniella | Git-ansvarig (sprint 2) | Slice 4 (inbakade fakta i `ChatSession`), tester för den, `BACKLOG.md` sprint 1  |
 | Aysha |         |                                                  |
 
 ## Roller i Scrum
@@ -27,7 +25,7 @@
 | Daniella | Dokumentationsansvarig | Git-ansvarig |
 | Aysha | Scrum Master | Scrum Master |
 
-Samma som i `SCRUM.md`. Ingen har samma roll i båda sprintarna.
+Samma som i `SCRUM.md`.
 
 ## Vem gjorde vad
 
@@ -37,8 +35,10 @@ Skriv in varje persons git-namn exakt som det står i `git config user.name`. Sk
 |------|------------------------|----------------|-------------------|
 |  Max |                        |                |                   |
 |  Lazo|                        |                |                   |
-|  Daniella    |                |                |                   |
+| Daniella | DaniellaRush | Slice 4 (`ChatSession`, `ChatSessionTests`) | `BACKLOG.md` (sprint 1), Git-kontroller (sprint 2)|
 | Aysha | [Aysha] |                              |                   |
+
+Daniellas merge-commits syns som `DaniRushton` som är hennes GitHub-konto.
 
 ## Gruppregler
 
@@ -52,5 +52,5 @@ Skriv minst fem regler som ni faktiskt kommer att följa.
 
 ## Kanban-status vid inlämning
 
-- Antal kort i Done:
-- Antal kort kvar i Backlog:
+- Antal kort i Done: 3
+- Antal kort kvar i Backlog: 0
